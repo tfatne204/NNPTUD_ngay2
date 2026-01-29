@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sản phẩm A",
+    "price": 100
+  },
+  {
+    "name": "Sản phẩm B",
+    "price": 200
+  },
+  {
+    "name": "Sản phẩm C",
+    "price": 150
+  },
+  {
+    "name": "Sản phẩm D",
+    "price": 300
+  },
+  {
+    "name": "Sản phẩm E",
+    "price": 50
+  }
+]
